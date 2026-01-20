@@ -1,0 +1,44 @@
+Emacs*font: Monospace-12
+Emacs.FontBackend: xft
+
+XTerm*background:       black
+XTerm*foreground:       green
+XTerm*cursorColor:      green
+XTerm.vt100.geometry:   79x25
+XTerm*scrollBar:        false
+XTerm*scrollTtyOutput:  false
+!XTerm*font: 9x15
+XTerm*font: -Misc-Fixed-Medium-R-Normal--15-140-75-75-C-90-ISO10646-1
+XTerm*metaSendsEscape: true
+!XTerm*font: terminus-14
+!XTerm*font: *-fixed-*-*-*-11-*
+!XTerm*VT100.Translations: #override \n\ <Btn1Up>: select-end(PRIMARY, CLIPBOARD, CUT_BUFFER0) \n\ Shift <KeyPress> Insert: insert-selection(CLIPBOARD) \n\ <KeyPress> Insert: insert-selection(PRIMARY)
+XTerm*VT100.Translations: #override \n\ <Btn1Up>: select-end(PRIMARY, CLIPBOARD, CUT_BUFFER0) \n\ Shift <KeyPress> Insert: insert-selection(CLIPBOARD)
+
+UXTerm*background:       black
+UXTerm*foreground:       green
+UXTerm*cursorColor:      green
+UXTerm.vt100.geometry:   79x25
+UXTerm*scrollBar:        false
+UXTerm*scrollTtyOutput:  false
+!UXTerm*font: 9x15
+UXTerm*font: -Misc-Fixed-Medium-R-Normal--15-140-75-75-C-90-ISO10646-1
+UXTerm*metaSendsEscape: true
+!UXTerm*eightBitInput: false
+!UXTerm*font: terminus-14
+!UXTerm*font: Fixed-11
+!UXTerm*font: *-fixed-*-*-*-12-*
+UXTerm*VT100.Translations: #override \n\ <Btn1Up>: select-end(PRIMARY, CLIPBOARD, CUT_BUFFER0) \n\ Shift <KeyPress> Insert: insert-selection(CLIPBOARD)
+
+! Use xlsfonts, Luke.
+
+! This allows changing uxterm font size by pressing M-[+-] or Mod4-[+-]. This is awsome!
+UXTerm.VT100.translations: #override \
+Meta <Key> minus: smaller-vt-font() \n\
+Meta <Key> plus: larger-vt-font() \n\
+Meta <Key> KP_Subtract: smaller-vt-font() \n\
+Meta <Key> KP_Add: larger-vt-font() \n\
+Super <Key> minus: smaller-vt-font() \n\
+Super <Key> plus: larger-vt-font() \n\
+Super <Key> KP_Subtract: smaller-vt-font() \n\
+Super <Key> KP_Add: larger-vt-font() \n
