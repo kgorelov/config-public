@@ -1,0 +1,29 @@
+export HISTSIZE=100000
+export HISEFILESIZE=100000
+
+alias la='ls -lAXh --color=always'   #Show all, sort by extension
+alias ls-al='ls -al'   #fix typo missing space
+alias l="ls -l"
+alias la="ls -la"
+alias clt="ls -clt | head -10"
+alias cd..='cd ..'     #fix typo missing space
+alias ..='cd ..'
+alias rp=realpath
+alias rm='rm -i'       #interactive = are you sure?
+alias vless=/usr/share/vim/vim80/macros/less.sh
+alias nohi="export HISTFILE="
+alias ack='ack-grep --color --group'
+alias dv="head -n1 debian/changelog | sed -e 's|.*(||' -e 's|).*||' | tr -d '\n'"
+alias wnew="ls --color -clt | head"
+alias new="ls --color -clt | head"
+alias newone="ls -ct | head -1"
+alias u2w='iconv -f UTF-8 -t WINDOWS-1251'
+alias w2u='iconv -f WINDOWS-1251 -t UTF-8'
+alias mc="mc -b"
+alias quit=exit
+alias chomp="sed -e 's/\n$//'"
+alias xc="chomp | xclip -selection c"
+alias open=xdg-open
+alias o=xdg-open
+alias cless="colordiff | less -R -n"
+alias mkcd='function _mkcd(){ mkdir -p $1 && cd $_;};_mkcd'
