@@ -3,7 +3,7 @@ do
     source $f
 done
 
-[ -d ~/.config/bash/secret-aliases ] &&
+[ -d ~/.config/secret_bash/aliases ] &&
 for f in ~/.config/bash/secret-aliases/*; do
     source "$f"
 done
