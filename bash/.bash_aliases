@@ -4,7 +4,7 @@ do
 done
 
 [ -d ~/.config/secret_bash/aliases ] &&
-for f in ~/.config/bash/secret-aliases/*; do
+for f in ~/.config/secret_bash/aliases/*; do
     source "$f"
 done
 
