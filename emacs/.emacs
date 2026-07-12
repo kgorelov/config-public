@@ -495,7 +495,8 @@
 ;  (set-face-font 'default "Terminus-21:bold"))
 ;  (set-face-font 'default "Terminus-17:bold"))
 ;  (set-face-font 'default "Monospace-12"))
-  (set-face-font 'default "Monospace-14")) ; prev
+;  (set-face-font 'default "Monospace-14")) ; prev
+  (set-face-font 'default "ModernDOS9x16-20")) ; DOS Turbo Pascal style
 ;  (set-face-font 'default "Courier New-14"))
   ;; (set-face-font 'default "Fixed-11")) ;; X-Term Font
 
@@ -504,7 +505,8 @@
 ;(add-to-list 'default-frame-alist '(font . "Terminus-17"))
 ;; (add-to-list 'default-frame-alist '(font . "Fixed-11"))
 ;(add-to-list 'default-frame-alist '(font . "Monospace-12"))
-(add-to-list 'default-frame-alist '(font . "Monospace-14"))
+;(add-to-list 'default-frame-alist '(font . "Monospace-14"))
+(add-to-list 'default-frame-alist '(font . "ModernDOS9x16-20"))
 ;(add-to-list 'default-frame-alist '(font . "Terminus-17:bold"))
 ;(add-to-list 'default-frame-alist '(font . "Terminus-21:bold"))
 ;(add-to-list 'default-frame-alist '(font . "Terminus-21"))
@@ -590,7 +592,8 @@
 ;(load-theme 'deeper-blue t)
 ;(load-theme 'redshift2 t)
 ;(load-theme 'orange t)      ; Preferred
-(load-theme 'financial t)      ; Preferred
+;(load-theme 'financial t)      ; Preferred
+(load-theme 'turbo-pascal t)      ; Preferred
 ;(load-theme 'chalkboard t)  ; Preferred
 
 ;(load-theme 'green t)       ; Preferred, Favorite
@@ -613,10 +616,10 @@
  ;; Your init file should contain only one such instance.
  ;; If there is more than one, they won't work right.
  '(custom-safe-themes
-   '("8a3ccb92af132b7ce3386051168e18cb7e6ae465d0875ba3aebccc10929bcc10" "044347bac103246efcfa386be1e9651b65598508969dbbb0de37d4626ddd392f" "026c1944b6e5bd20db8795d02f67606e22fe33836d9804c582fa910307cb3c31" "aad960bdafabf99f6dfc8f4992620f9ea1700a226abd4537740a4cab532b5389" "c7960a05c0dbabaed42a335a66ebac2bea6749c015bd8f695ec8e25a686b939e" "21a988b1aca4dce864903b2bb8a9656618d34bf7a9be07ccd4366d68c5a2642b" "676cc06c1f5e58ea633ac0464d87c6e67359d854cffecdcd165a95a050d899d6" default))
+   '("2b5dfb97cde931e62b5b39bf4062e1d493d6e54ce5d2e6a4b4f7ac65e9e614f8" "8a3ccb92af132b7ce3386051168e18cb7e6ae465d0875ba3aebccc10929bcc10" "044347bac103246efcfa386be1e9651b65598508969dbbb0de37d4626ddd392f" "026c1944b6e5bd20db8795d02f67606e22fe33836d9804c582fa910307cb3c31" "aad960bdafabf99f6dfc8f4992620f9ea1700a226abd4537740a4cab532b5389" "c7960a05c0dbabaed42a335a66ebac2bea6749c015bd8f695ec8e25a686b939e" "21a988b1aca4dce864903b2bb8a9656618d34bf7a9be07ccd4366d68c5a2642b" "676cc06c1f5e58ea633ac0464d87c6e67359d854cffecdcd165a95a050d899d6" default))
  '(ispell-dictionary nil)
  '(package-selected-packages
-   '(magit goto-last-change pandoc-mode edit-server treemacs leetcode go-mode solarized-theme gnu-elpa-keyring-update color-theme-solarized flymd markdown-preview-mode markdown-mode py-autopep8 pep8 codesearch cmake-mode)))
+   '(kotlin-mode grip-mode gh-md magit goto-last-change pandoc-mode edit-server treemacs leetcode go-mode solarized-theme gnu-elpa-keyring-update color-theme-solarized flymd markdown-preview-mode markdown-mode py-autopep8 pep8 codesearch cmake-mode)))
 (custom-set-faces
  ;; custom-set-faces was added by Custom.
  ;; If you edit it by hand, you could mess it up, so be careful.
